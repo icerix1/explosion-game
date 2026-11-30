@@ -4,11 +4,14 @@ Prototipo de juego arcade para navegador. No tenés arma: sos el arma.
 
 ## Cómo se juega
 
-Tenés dos formas y alternás entre ellas todo el tiempo.
+Tu cuerpo son varios pedazos repartidos por la arena.
 
-- **Chispa (vulnerable):** seguís al cursor. Pasar rozando a los enemigos junta calor.
-- **Explosión (letal):** hacé click y te partís en 8 esquirlas que persiguen tu cursor y matan lo que tocan. Cada baja devuelve un poco de calor.
-- **Rearmarte:** con otro click, o cuando se acaba el calor, volvés a ser chispa en la esquirla más cercana al cursor.
+- **Chispa:** una de tus piezas sigue al cursor. Pasar rozando a los enemigos junta calor.
+- **Brasas:** el resto de tus piezas quedan quietas donde cayeron. Son tus vidas y tu metralla.
+- **Explosión:** hacé click y todas tus piezas vuelan hacia el cursor, matando lo que tocan. Dura mientras tengas calor.
+- **Rearmarte:** con otro click, la pieza más cercana al cursor pasa a ser tu chispa y las demás quedan donde caen.
+- **Perder piezas:** los enemigos apagan las brasas pisándolas (los hexágonos grandes las buscan). Si tocan tu chispa, la perdés y saltás a otra brasa. Sin piezas, se termina.
+- **Ganar piezas:** juntá las brasas que aparecen en la arena, o hacé 10 bajas en una sola explosión.
 
 En el celular: arrastrá para mover y tocá para explotar. La barra espaciadora también explota y la tecla `M` silencia el sonido.
 
