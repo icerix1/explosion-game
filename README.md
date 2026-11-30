@@ -4,11 +4,13 @@ Prototipo de juego arcade para navegador. No tenés arma: sos el arma.
 
 ## Cómo se juega
 
-- **Apretá** (mouse o dedo): explotás en 8 esquirlas que matan lo que tocan.
-- **Mantené** y mové el cursor: elegís en cuál esquirla te convertís. El mundo va en cámara lenta mientras tanto.
-- **Soltá**: aparecés ahí. Cada baja recarga la explosión.
+Tenés dos formas y alternás entre ellas todo el tiempo.
 
-Un click rápido te lleva directo al punto donde clickeaste. La tecla `M` silencia el sonido.
+- **Chispa (vulnerable):** seguís al cursor. Pasar rozando a los enemigos junta calor.
+- **Explosión (letal):** hacé click y te partís en 8 esquirlas que persiguen tu cursor y matan lo que tocan. Cada baja devuelve un poco de calor.
+- **Rearmarte:** con otro click, o cuando se acaba el calor, volvés a ser chispa en la esquirla más cercana al cursor.
+
+En el celular: arrastrá para mover y tocá para explotar. La barra espaciadora también explota y la tecla `M` silencia el sonido.
 
 ## Cómo correrlo
 
